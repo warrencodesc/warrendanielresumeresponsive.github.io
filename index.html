@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warren Daniel | Resume</title>
+
+<style>
+:root{
+  --primary: #0b1cff;
+  --accent: #c49110;
+  --dark: #111;
+  --light: #f5f5f5;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: "Times New Roman", Times, serif;
+  background: var(--light);
+  color: var(--dark);
+  line-height:1.6;
+}
+
+header{
+  background:red;
+  color:#000;
+  text-align:center;
+  padding:40px 20px;
+  border-bottom:4px solid var(--accent);
+}
+
+header h1{
+  font-size:3rem;
+  font-weight:900;
+}
+
+header p{
+  font-size:1.2rem;
+  margin-top:8px;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:40px 20px;
+  display:grid;
+  grid-template-columns: 1fr 2fr;
+  gap:40px;
+}
+
+.sidebar{
+  background:#fff;
+  padding:25px;
+  border-left:6px solid var(--primary);
+  box-shadow:0 0 15px rgba(0,0,0,.08);
+}
+
+.sidebar h2{
+  color:var(--primary);
+  margin-bottom:10px;
+}
+
+.sidebar ul{
+  list-style:none;
+  margin-bottom:25px;
+}
+
+.sidebar li{
+  margin-bottom:8px;
+}
+
+.content{
+  background:#fff;
+  padding:25px;
+  box-shadow:0 0 15px rgba(0,0,0,.08);
+}
+
+.section{
+  margin-bottom:35px;
+}
+
+.section h2{
+  color:var(--primary);
+  margin-bottom:15px;
+  border-bottom:2px solid var(--accent);
+  padding-bottom:5px;
+}
+
+.job{
+  margin-bottom:20px;
+  transition:transform .4s ease;
+}
+
+.job:hover{
+  transform:scale(1.03);
+}
+
+.job h3{
+  font-weight:800;
+}
+
+.job p{
+  font-size:.95rem;
+}
+
+a{
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:bold;
+}
+
+a:hover{
+  color:var(--accent);
+}
+
+@media (max-width: 768px){
+  .container{
+    grid-template-columns:1fr;
+  }
+
+  header h1{
+    font-size:2rem;
+  }
+
+  .sidebar{
+    border-left:none;
+    border-top:6px solid var(--primary);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Warren Daniel</h1>
+  <p>wa667160@ucf.edu | Orlando, FL |
+     <a href="https://www.linkedin.com/in/warren-daniel-38a71934b" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p>
+</header>
+
+<div class="container">
+
+  <aside class="sidebar">
+    <h2>Skills</h2>
+    <ul>
+      <li>Java Programming</li>
+      <li>HTML / CSS</li>
+      <li>MySQL</li>
+      <li>Multithreading</li>
+      <li>Problem Solving</li>
+    </ul>
+
+    <h2>Education</h2>
+    <p><strong>University of Central Florida</strong><br>
+    B.S. Information Technology<br>
+    Expected Graduation: Spring 2026</p>
+  </aside>
+
+  <section class="content">
+
+    <div class="section">
+      <h2>Professional Objective</h2>
+      <p>Motivated Information Technology student at UCF seeking opportunities to apply programming, problem-solving, and software development skills in a professional environment.</p>
+    </div>
+
+    <div class="section">
+      <h2>Work Experience</h2>
+
+      <div class="job">
+        <h3>Enzian Theater — Team Member</h3>
+        <p>Provided customer service, handled transactions, and maintained operational efficiency in a fast-paced environment.</p>
+      </div>
+
+      <div class="job">
+        <h3>Barista Experience</h3>
+        <p>Prepared specialty beverages, delivered excellent customer service, and maintained high standards of quality and consistency.</p>
+      </div>
+
+    </div>
+
+    <div class="section">
+      <h2>Projects</h2>
+
+      <div class="job">
+        <h3>Multithreaded Banking Simulator</h3>
+        <p>Developed a synchronized multi-threaded Java application simulating banking transactions using ReentrantLocks and ExecutorService.</p>
+      </div>
+
+      <div class="job">
+        <h3>Web-Based Banking Portal</h3>
+        <p>Created a JSP/Servlet-based web application integrated with MySQL, featuring authentication and role-based access control.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>
